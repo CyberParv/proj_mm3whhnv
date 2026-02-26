@@ -1,0 +1,43 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 0 0% 98%;
+  --foreground: 0 0% 10%;
+
+  --card: 0 0% 100%;
+  --card-foreground: 0 0% 10%;
+
+  --primary: 0 0% 10%;
+  --primary-foreground: 0 0% 98%;
+
+  --secondary: 40 52% 59%;
+  --secondary-foreground: 0 0% 10%;
+
+  --accent: 31 25% 44%;
+  --accent-foreground: 0 0% 98%;
+
+  --muted: 30 20% 95%;
+  --muted-foreground: 0 0% 42%;
+
+  --border: 30 18% 90%;
+  --ring: 40 52% 59%;
+
+  --destructive: 0 73% 42%;
+  --destructive-foreground: 0 0% 98%;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+body {
+  @apply bg-background text-foreground font-body;
+}
+
+h1, h2, h3, h4 {
+  @apply font-heading;
+}
